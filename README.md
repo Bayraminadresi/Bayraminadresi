@@ -11,6 +11,33 @@ Most of them don't even ask for internet permission.
 
 </div>
 
+<details>
+<summary><b>🇹🇷 Türkçe için tıklayın</b></summary>
+
+<br>
+
+**Sessiz kalan uygulamalar: çevrimdışı, reklamsız, takipsiz.**
+
+Merhaba, ben Bayram. Bilgisayar mühendisliği öğrencisiyim ve Flutter ile gizliliğe önem veren Android uygulamaları geliştiriyorum. Çoğu internet izni bile istemiyor.
+
+**Android uygulamaları**
+
+- [**Quiet Keys**](https://github.com/Bayraminadresi/quiet-keys): F, Türkçe Q ve QWERTY düzenli Türkçe klavye; boşluk tuşu dokunmatik yüzey, internetsiz sesle yazma
+- [**Off-Grid Share**](https://github.com/Bayraminadresi/offgrid-share): Telefondan telefona dosya gönderme. İnternet ve sunucu yok, uçtan uca şifreli
+- [**Grab**](https://github.com/Bayraminadresi/grab): Reklamsız indirme yöneticisi; çok bağlantılı indirme, duraklat/sürdür, web sayfalarından video kaydetme
+- [**Photo Scrub**](https://github.com/Bayraminadresi/photo-scrub): Fotoğraflardaki konum ve gizli bilgileri siler, paylaşmadan önce yüzleri bulanıklaştırır
+- [**Quiet PDF**](https://github.com/Bayraminadresi/quiet-pdf): Metni ekrana göre yeniden dizen okuma modlu, vurgu ve notlu çevrimdışı PDF okuyucu
+- [**QR Forge**](https://github.com/Bayraminadresi/qr-forge): QR kod oluşturucu ve okuyucu; desen, renk, logo, Wi-Fi QR, SVG çıktı
+- [**App Mixer**](https://github.com/Bayraminadresi/app-mixer): Android'de her uygulamaya ayrı ses seviyesi. Root gerekmez
+
+Her uygulamanın sayfasındaki **Releases** bölümünden APK'yı indirebilirsiniz. Uygulamaların hepsi Türkçe ve İngilizce.
+
+**Diğer projeler:** [bulanık mantık modellerinin yorumlanabilirliği](https://github.com/Bayraminadresi/fuzzy-logic-project) (Python), [3D labirent oyunu](https://github.com/Bayraminadresi/3D-Labirent-Oyunu) (Python), [akıllı ev simülatörü](https://github.com/Bayraminadresi/akilli-ev-simulatoru) (C#).
+
+Bir uygulama işinize yaradıysa reposuna ⭐ bırakmanız başkalarının da bulmasını kolaylaştırır. Hata bildirimi ve fikirler için Issues açabilirsiniz.
+
+</details>
+
 ### 📱 Android apps
 
 | | App | What it does | Download |
