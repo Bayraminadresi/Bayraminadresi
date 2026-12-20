@@ -9,6 +9,8 @@
 Hi, I'm Bayram, a computer engineering student building privacy-first Android apps with Flutter.
 Most of them don't even ask for internet permission.
 
+🌐 **[bayraminadresi.github.io](https://bayraminadresi.github.io)** · English / Türkçe
+
 </div>
 
 <details>
@@ -29,6 +31,8 @@ Merhaba, ben Bayram. Bilgisayar mühendisliği öğrencisiyim ve Flutter ile giz
 - [**Quiet PDF**](https://github.com/Bayraminadresi/quiet-pdf): Metni ekrana göre yeniden dizen okuma modlu, vurgu ve notlu çevrimdışı PDF okuyucu
 - [**QR Forge**](https://github.com/Bayraminadresi/qr-forge): QR kod oluşturucu ve okuyucu; desen, renk, logo, Wi-Fi QR, SVG çıktı
 - [**App Mixer**](https://github.com/Bayraminadresi/app-mixer): Android'de her uygulamaya ayrı ses seviyesi. Root gerekmez
+
+Tüm uygulamalar ekran görüntüleriyle Türkçe sitede: **[bayraminadresi.github.io](https://bayraminadresi.github.io/?lang=tr)**
 
 Her uygulamanın sayfasındaki **Releases** bölümünden APK'yı indirebilirsiniz. Uygulamaların hepsi Türkçe ve İngilizce.
 
