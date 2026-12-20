@@ -1,7 +1,15 @@
-## Hi, I'm Bayram 👋
+<div align="center">
 
-Computer engineering student building **privacy-first Android apps** with Flutter.
-Everything I ship works **offline**: no ads, no tracking, no accounts — and most apps don't even ask for internet permission.
+<img src="assets/quiet-studio.png" width="96" alt="Quiet Studio">
+
+# Quiet Studio
+
+**Apps that stay quiet: offline, no ads, no tracking.**
+
+Hi, I'm Bayram, a computer engineering student building privacy-first Android apps with Flutter.
+Most of them don't even ask for internet permission.
+
+</div>
 
 ### 📱 Android apps
 
